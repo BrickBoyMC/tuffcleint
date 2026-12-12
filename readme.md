@@ -25,7 +25,7 @@ If you have discovered this repository, **do not harass, contact, or bother Bric
 
 ### A Note on Selective Enforcement
 
-It is always fascinating how quickly school administrations jump at the opportunity to punish student developers who happen to attend their district, yet remain completely silent when it comes to the high-profile developers actually building and maintaining the upstream software. Going after an easy target in your own hallway just because you have jurisdiction over them—while ignoring the broader ecosystem entirely—is a convenient shortcut rather than an actual solution. If you want to block a site, use your network filter like everyone else instead of targeting individual students.
+It is always fascinating how quickly school administrations jump at the opportunity to punish student developers who happen to attend their district, yet remain completely silent when it comes to the high-profile developers actually building and maintaining the main software. 
 
 ## Disclaimer & Credits
 
