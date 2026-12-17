@@ -15,7 +15,7 @@ A web-hosted version of **TuffClient** for **Eaglercraft**, deployed via **GitHu
 
 ## Usage
 
-1. Visit the live GitHub Pages deployment link (`https://brickboymc.github.io/tuffcleint/`).
+1. Visit the live GitHub Pages deployment link [https://brickboymc.github.io/tuffcleint/](url).
 2. Wait for the web assets and WebAssembly/JavaScript runtime to finish loading.
 3. Configure your profile settings and join a compatible server or launch a singleplayer world.
 
